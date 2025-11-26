@@ -1,0 +1,21 @@
+#!/bin/bash
+read -p "Enter how many numbers : " n
+echo "Enter $n numbers : "
+numbers=()
+for (( i=0;i<n;i++ ));do
+	read num
+	numbers+=($num)
+done
+read -p "Enter the number to search for : " key
+found=0
+for val in "${numbers[@]}";do
+	if [ "$val" -eq "$key" ];then
+		found=1
+		break
+	fi
+done
+if [ $found -eq 1 ];then
+	echo "$key is found in the array"
+else
+	echo "$key is not found in the array"
+fi

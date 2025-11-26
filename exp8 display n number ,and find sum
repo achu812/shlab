@@ -1,0 +1,12 @@
+#!/bin/bash
+read -p "Enter how many numbers : " n
+numbers=()
+sum=0
+echo "Enter $n numbers: "
+for (( i=0;i<n;i++ ));do
+	read num
+	numbers+=($num)
+	sum=$((sum+num))
+done
+echo "Numbers entered : ${numbers[@]}"
+echo "Sum of numbers : $sum"

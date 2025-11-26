@@ -1,0 +1,11 @@
+#!/bin/bash
+strings=()
+echo "Enter 5 strings: "
+for((i=0;i<5;i++));do
+	read str
+	strings+=("$str")
+done
+echo -e "\n Sorted string"
+for s in $(printf "%s\n" "${strings[@]}" | sort);do
+	echo "$s"
+done

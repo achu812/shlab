@@ -1,0 +1,12 @@
+#!/bin/bash
+read -p "Enter the value of N : " n
+if [[ "$n"=~^[0-9][1-9]*$ ]];then
+	echo "First $n natural numbers are "
+	for(( i=1;i<=n;i++ ))
+	do
+		echo -n  "$i "
+	done
+	echo
+else
+	echo "please enter a valid positive number"
+fi
